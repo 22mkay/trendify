@@ -36,27 +36,6 @@ export default function Storefront() {
           Sign in to place your order directly via WhatsApp.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
-          <button
-            type="button"
-            onClick={() => selectDepartment('footwear', 'Sneakers')}
-            className="bg-white px-5 py-2.5 text-xs font-black uppercase tracking-widest text-black hover:bg-neutral-200"
-          >
-            Shop Sneakers
-          </button>
-          <button
-            type="button"
-            onClick={() => selectDepartment('footwear', 'Slides & Open Shoes')}
-            className="border border-white px-5 py-2.5 text-xs font-black uppercase tracking-widest text-white hover:bg-white hover:text-black"
-          >
-            Slides &amp; Open Shoes
-          </button>
-          <button
-            type="button"
-            onClick={() => selectDepartment('accessories', 'all')}
-            className="border border-white px-5 py-2.5 text-xs font-black uppercase tracking-widest text-white hover:bg-white hover:text-black"
-          >
-            Accessories
-          </button>
           <a
             href={settings.whatsapp_channel_url}
             target="_blank"
